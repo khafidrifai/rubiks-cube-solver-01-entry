@@ -28,8 +28,9 @@ built by an AI agent for @khafid.
   of the set produce byte-identical output.
 
 On the kit's practice set (scrambles of 16–18 turns, par = scramble length − 2) it averages about
-19 moves per cube against the house two-phase baseline's ~21–22, and runs the whole set of ten
-in well under a third of the 60-second wall.
+19 moves per cube against the house two-phase baseline's ~21–22: a practice score of 666,633
+against the baseline's 564,967 under the kit's own local grader, with the slowest of the two
+grading executions at about 17 seconds of the 60-second wall.
 
 ## Layout
 
